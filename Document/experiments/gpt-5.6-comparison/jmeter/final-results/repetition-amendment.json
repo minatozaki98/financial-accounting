@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-02",
+  "original_fingerprint": "7797b8fc802c96116191d52f5ce71ad5a89bbd82d54341952fb41bc2119aab31",
+  "retained_repetitions": [
+    1,
+    2
+  ],
+  "reason": "User requested fewer repetitions after first two 50-user blocks were accepted. Uniform reduction for all profiles and builds. Third-repetition attempts excluded, including all partial results.",
+  "blocks": [
+    {
+      "profile": "p50",
+      "repeat": 1,
+      "order": [
+        "baseline",
+        "gpt55",
+        "luna",
+        "terra",
+        "sol"
+      ]
+    },
+    {
+      "profile": "p50",
+      "repeat": 2,
+      "order": [
+        "luna",
+        "terra",
+        "sol",
+        "baseline",
+        "gpt55"
+      ]
+    },
+    {
+      "profile": "p100",
+      "repeat": 1,
+      "order": [
+        "gpt55",
+        "luna",
+        "terra",
+        "sol",
+        "baseline"
+      ]
+    },
+    {
+      "profile": "p100",
+      "repeat": 2,
+      "order": [
+        "terra",
+        "sol",
+        "baseline",
+        "gpt55",
+        "luna"
+      ]
+    },
+    {
+      "profile": "p500",
+      "repeat": 1,
+      "order": [
+        "luna",
+        "terra",
+        "sol",
+        "baseline",
+        "gpt55"
+      ]
+    },
+    {
+      "profile": "p500",
+      "repeat": 2,
+      "order": [
+        "sol",
+        "baseline",
+        "gpt55",
+        "luna",
+        "terra"
+      ]
+    },
+    {
+      "profile": "soak",
+      "repeat": 1,
+      "order": [
+        "terra",
+        "sol",
+        "baseline",
+        "gpt55",
+        "luna"
+      ]
+    },
+    {
+      "profile": "soak",
+      "repeat": 2,
+      "order": [
+        "baseline",
+        "gpt55",
+        "luna",
+        "terra",
+        "sol"
+      ]
+    },
+    {
+      "profile": "spike",
+      "repeat": 1,
+      "order": [
+        "sol",
+        "baseline",
+        "gpt55",
+        "luna",
+        "terra"
+      ]
+    },
+    {
+      "profile": "spike",
+      "repeat": 2,
+      "order": [
+        "gpt55",
+        "luna",
+        "terra",
+        "sol",
+        "baseline"
+      ]
+    }
+  ]
+}
