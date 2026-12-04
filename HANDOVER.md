@@ -23,3 +23,9 @@ The completed comparison contains 50 accepted runs across five builds, five prof
 GPT-5.5 had the lowest median p95 in every profile. All five builds passed both 50-user and spike repetitions, and all missed the 500-user latency gate twice. GPT-5.5 alone passed both 100-user repetitions. The baseline passed both soak gates, Luna, Terra, and Sol each passed one, and GPT-5.5 passed neither. All 50 scored runs recorded zero errors.
 
 Akamai confirmed deletion of the target VM (112367636) and generator VM (112367639). Both instance lookups returned HTTP 404 on December 4, 2026 at 13:07 Bangkok time. Compute billing for those instances ended at deletion. Akamai showed USD 13.40 in account-wide uninvoiced charges at teardown. The VPC and firewall were retained.
+
+## 2026-12-04 Multi-model thesis and test values
+
+The expanded thesis adds GPT-5.5, GPT-5.6 Luna, Terra, and Sol to the original GPT-5.4 study. Section 4.9 compares SonarQube, OWASP ZAP, and JMeter. Table 4.15 on page 89 reports median soak and spike recovery p95 drift. Appendix O starts on page 153 and records source revisions and individual measurements. Pages 158–159 show each soak and spike drift percentage. [Word source](Document/outputs/Final_Thesis_Report_Multi_Model.docx) · [Thesis PDF](Document/outputs/Final_Thesis_Report_Multi_Model.pdf)
+
+The six-page test-values PDF reports data for all five models. Its JMeter tables contain measured latency, throughput, errors, and soak and spike drift. The thesis records the configured gates and their outcomes. GPT-5.4 is labeled as historical because it was measured in earlier sessions with different run counts and ZAP counting methods. [Model benchmark test values](Document/outputs/Model_Benchmark_Test_Values.pdf)
