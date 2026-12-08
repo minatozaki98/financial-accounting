@@ -35,3 +35,7 @@ The six-page test-values PDF reports data for all five models. Its JMeter tables
 The six-page conference paper condenses the expanded multi-model thesis and includes GPT-5.4 historical outcomes, the controlled GPT-5.5 and GPT-5.6 Luna, Terra and Sol comparisons, and median soak and spike recovery drift. The methodology, findings, limitations and conclusion are updated. The PDF was checked for IEEE two-column layout, its eight-page limit, embedded fonts, table pagination, and the copyright notice on page one.
 
 [IEEE Word source](Document/outputs/InCIT2026_Paper43_Multi_Model_IEEE.docx) · [IEEE PDF](Document/outputs/InCIT2026_Paper43_Multi_Model_IEEE.pdf)
+
+### 2026-12-08 Complete IEEE JMeter metric comparison
+
+The IEEE paper now includes all five model revisions across all five JMeter profiles. Tables III–VII report median p95, median p99, median throughput, scored error rate, and median soak/spike recovery drift. The added values were cross-checked against the expanded thesis and retained benchmark data. GPT-5.4 is identified as historical. The manuscript still has six pages, embedded fonts, and the first-page copyright notice.
