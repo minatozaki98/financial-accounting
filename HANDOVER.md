@@ -29,3 +29,9 @@ Akamai confirmed deletion of the target VM (112367636) and generator VM (1123676
 The expanded thesis adds GPT-5.5, GPT-5.6 Luna, Terra, and Sol to the original GPT-5.4 study. Section 4.9 compares SonarQube, OWASP ZAP, and JMeter. Table 4.15 on page 89 reports median soak and spike recovery p95 drift. Appendix O starts on page 153 and records source revisions and individual measurements. Pages 158–159 show each soak and spike drift percentage. [Word source](Document/outputs/Final_Thesis_Report_Multi_Model.docx) · [Thesis PDF](Document/outputs/Final_Thesis_Report_Multi_Model.pdf)
 
 The six-page test-values PDF reports data for all five models. Its JMeter tables contain measured latency, throughput, errors, and soak and spike drift. The thesis records the configured gates and their outcomes. GPT-5.4 is labeled as historical because it was measured in earlier sessions with different run counts and ZAP counting methods. [Model benchmark test values](Document/outputs/Model_Benchmark_Test_Values.pdf)
+
+## 2026-12-08 Multi-model IEEE conference manuscript
+
+The six-page conference paper condenses the expanded multi-model thesis and includes GPT-5.4 historical outcomes, the controlled GPT-5.5 and GPT-5.6 Luna, Terra and Sol comparisons, and median soak and spike recovery drift. The methodology, findings, limitations and conclusion are updated. The PDF was checked for IEEE two-column layout, its eight-page limit, embedded fonts, table pagination, and the copyright notice on page one.
+
+[IEEE Word source](Document/outputs/InCIT2026_Paper43_Multi_Model_IEEE.docx) · [IEEE PDF](Document/outputs/InCIT2026_Paper43_Multi_Model_IEEE.pdf)
